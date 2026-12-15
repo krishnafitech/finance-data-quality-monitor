@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-dq-monitor"
+version = "0.1.0"
+description = "Scheduled checks on mappings, missing members and unmapped rows in finance data feeds"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+finance-dq-monitor = "finance_dq_monitor.cli:main"
+
+[tool.setuptools]
+packages = ["finance_dq_monitor"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
