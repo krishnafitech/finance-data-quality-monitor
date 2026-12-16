@@ -31,6 +31,10 @@ pip install -e .
 finance-dq-monitor demo --out demo_data
 ```
 
+## Demo output
+
+`docs/demo` holds the output of `finance-dq-monitor demo --out docs/demo`: the synthetic input files, the reports, and `demo_output.txt` with what the command prints. All names and numbers are invented.
+
 ## Run on your files
 
 ```
@@ -65,11 +69,17 @@ Cron, every weekday at 7:00:
 
 Windows Task Scheduler: create a basic task that runs `finance-dq-monitor` with the same arguments, and add an action on a non-zero exit code.
 
+## Known limits
+
+- Works on CSV extracts. It does not connect to an ERP or a planning tool directly.
+- Dimension names other than Account and Level need a change in `Settings`.
+- Reconciliations allow an absolute difference of 1.0 by default (`amount_tolerance` in `Settings`).
+
 ## Tests
 
 ```
-pip install -e ".[test]"
-pytest
+pip install -r requirements-dev.txt
+python -m pytest -q
 ```
 
 ## Notes

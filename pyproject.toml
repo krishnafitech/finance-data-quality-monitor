@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "finance-dq-monitor"
-version = "0.1.0"
+version = "1.0.0"
 description = "Scheduled checks on mappings, missing members and unmapped rows in finance data feeds"
 readme = "README.md"
 license = { text = "MIT" }

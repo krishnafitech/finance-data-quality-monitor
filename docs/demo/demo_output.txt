@@ -1,0 +1,18 @@
+# Finance data quality report
+
+Run: demo.
+
+Critical: 12. Warning: 4. New since last run: 16. Resolved since last run: 0.
+
+| Check | Severity | Issues | Amount at stake |
+|---|---|---|---|
+| Source mapped twice | Critical | 1 | 648,611.36 |
+| Missing level member | Critical | 3 | 777,538.38 |
+| Mapping to missing member | Critical | 1 | 337,854.13 |
+| Unmapped source account | Critical | 3 | 640,000.00 |
+| Load difference | Critical | 2 | 46,970.15 |
+| Control total break | Critical | 1 | 12,500.00 |
+| Blank key fields | Critical | 1 | 5,000.00 |
+| Inactive level member | Warning | 3 | 967,723.94 |
+| Mapping to inactive member | Warning | 1 | 405,278.90 |
+
