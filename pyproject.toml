@@ -7,7 +7,7 @@ name = "finance-dq-monitor"
 version = "1.0.0"
 description = "Scheduled checks on mappings, missing members and unmapped rows in finance data feeds"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "Proprietary" }
 requires-python = ">=3.10"
 dependencies = ["pandas>=2.0", "numpy>=1.24"]
 
